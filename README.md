@@ -1,4 +1,8 @@
 GENDER ANALYSIS:
+
+
+
+
 . Project Overview
 This project focuses on analysing customer data using IBM SPSS Modeler. The project uses the Telco Customer Dataset imported from Excel. It analyses customer gender, age, and the relationship between gender and customer churn. The main purpose is to understand customer characteristics and identify useful patterns through data analysis.
 2. Problem Statement
