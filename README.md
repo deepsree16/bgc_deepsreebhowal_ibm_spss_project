@@ -1,1 +1,1 @@
-# bgc_deepsreebhowal_ibm_spss_project
+gender analysis by using ibm SPSS model 
